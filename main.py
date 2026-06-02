@@ -7,7 +7,7 @@ from functools import wraps
 
 app = Flask(__name__)
 
-client = MongoClient('mongodb+srv://vu241fa04a72_db_user:sandeep@cluster0.pck3mtl.mongodb.net/?appName=Cluster0')
+client = MongoClient('')
 db = client["jwt"]
 user_collections = db["users"]
 
